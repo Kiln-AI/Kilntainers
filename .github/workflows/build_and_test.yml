@@ -27,7 +27,7 @@ jobs:
         run: uv run python3 -m pytest -vv -n auto .
 
       - name: Check Python Types
-        run: uvx ty check
+        run: uv run ty check
 
       - name: Build
         run: uv build
